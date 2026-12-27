@@ -5,3 +5,12 @@
 - [ ] **CPP-03 - Develop CUDA backend**: Select kernels from measured hotspots; validate results against CPU references on NVIDIA hardware.
 - [ ] **CPP-04 - Develop ROCm backend**: Qualify equivalent kernels on supported AMD hardware; preserve functional CPU fallback.
 - [ ] **CPP-05 - Benchmark and package Linux targets**: Measure wall time, memory, throughput and accuracy before publishing native artifacts.
+
+## Implementation checkpoints
+
+Complete these checkpoints within their parent tasks; keep the parent open until its acceptance checks are satisfied.
+
+- [ ] **CPP-01.1 - Develop stable numerical primitives**: Implement reduction, interpolation and matrix operations only for measured cross-domain use cases. Check zero, extreme scale, nonfinite and singular inputs.
+- [ ] **CPP-02.1 - Qualify array interoperability**: Test complex/real dtypes, strides, byte counts, ownership and exceptions through pybind11. Record actual data copies.
+- [ ] **CPP-03.1 - Qualify CUDA memory and compute paths**: Compare explicitly selected kernels against CPU references across chunk sizes and device memory limits; test fallback without GPU.
+- [ ] **CPP-04.1 - Qualify ROCm memory and compute paths**: Validate equivalent mathematical contracts independently on AMD hardware. Record device and toolchain versions, accuracy and transfer cost.

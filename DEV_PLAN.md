@@ -46,3 +46,18 @@ Measure wall time, memory, throughput and accuracy before publishing native arti
 2. Implement the domain-specific functionality and compare against documented references.
 3. Integrate compatible dependency releases with contract tests.
 4. Qualify Linux distribution artifacts and document limitations.
+
+## Implementation sequence and acceptance
+
+Own dependency-light C++ CPU reference and accelerated numerical kernels. Detector physics belongs in scientific packages; use the common data contract at language boundaries.
+
+Start with contracts and independently runnable synthetic fixtures. Implement model families in isolation; integrate only compatible interfaces. Run scientific reference comparisons separately from software checks.
+
+| Checkpoint | Parent | Work | Acceptance evidence |
+| --- | --- | --- | --- |
+| CPP-01.1 | CPP-01 | Develop stable numerical primitives | Implement reduction, interpolation and matrix operations only for measured cross-domain use cases. Check zero, extreme scale, nonfinite and singular inputs. |
+| CPP-02.1 | CPP-02 | Qualify array interoperability | Test complex/real dtypes, strides, byte counts, ownership and exceptions through pybind11. Record actual data copies. |
+| CPP-03.1 | CPP-03 | Qualify CUDA memory and compute paths | Compare explicitly selected kernels against CPU references across chunk sizes and device memory limits; test fallback without GPU. |
+| CPP-04.1 | CPP-04 | Qualify ROCm memory and compute paths | Validate equivalent mathematical contracts independently on AMD hardware. Record device and toolchain versions, accuracy and transfer cost. |
+
+Record the exact test command, input/model versions, expected quantities and tolerance rationale in the validation documentation. Mark a checkpoint complete only when its required evidence exists.

@@ -8,6 +8,8 @@ Independent native library targets, reference CPU implementations and versioned 
 
 ## Component boundary
 
+Own dependency-light C++ CPU reference and accelerated numerical kernels. Detector physics belongs in scientific packages; use the common data contract at language boundaries.
+
 The scientific or technical implementation owns its domain contracts and exposes tested interfaces. Data formats may vary by workload but shared schema versions, units, axes and provenance remain explicit. Native implementations use stable data interfaces and are independently validated. Release dependencies are versioned only when compatible artifacts exist; the initial integration contracts do not imply that dependencies have already been released.
 
 ## Dependencies

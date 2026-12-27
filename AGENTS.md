@@ -4,6 +4,10 @@
 
 Reusable C++ numerical kernels and optional CPU, CUDA and ROCm backends.
 
+## Ownership and interface boundaries
+
+Own dependency-light C++ CPU reference and accelerated numerical kernels. Detector physics belongs in scientific packages; use the common data contract at language boundaries.
+
 ## Working on this repository
 
 - Keep domain responsibilities and interface contracts explicit.
@@ -12,6 +16,20 @@ Reusable C++ numerical kernels and optional CPU, CUDA and ROCm backends.
 - For numerical changes, record reference comparisons and tolerances.
 - For optimization changes, compare elapsed time, peak memory and numerical agreement.
 - Keep dependency releases and contracts compatible with their documented versions.
+
+## Development sequence
+
+1. Select a task and checkpoint in [TODO.md](TODO.md); read its acceptance criteria in [DEV_PLAN.md](DEV_PLAN.md).
+2. Define input/output contracts, units, supported domain, failure states and the smallest independent fixture before implementing behavior.
+3. Keep optional backends independently installable. Compare scientifically meaningful outputs using an independently justified tolerance; record runtime and peak memory for performance changes.
+4. Extend tests for normal, boundary and invalid cases. Distinguish contract fixtures from physical reference results. Update the matching task only when evidence exists.
+
+## Domain priorities
+
+- CPP-01.1: Develop stable numerical primitives.
+- CPP-02.1: Qualify array interoperability.
+- CPP-03.1: Qualify CUDA memory and compute paths.
+- CPP-04.1: Qualify ROCm memory and compute paths.
 
 ## Checks
 
