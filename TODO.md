@@ -19,3 +19,8 @@ Complete these checkpoints within their parent tasks; keep the parent open until
 
 - [ ] Compare CPU complex spectral reductions and any required GPU kernels against the direct DFT/Parseval reference for odd/even lengths, physical-scale amplitudes and phase; preserve unit metadata at bindings.
 - [ ] Benchmark only profiled hot paths using bounded small records; qualify CUDA and ROCm independently and report unavailable hardware rather than claiming backend equivalence.
+
+## Next integrated scientific milestones (2026-12-29)
+
+- [ ] **CPP-01.2**: Profile the retarded LISA harmonic and broadband link-response paths before kernel selection. If justified, compare batched finite-arm sinc/complex carrier and delay-prefix reductions against Python static endpoint and moving-orbit references, including near-collinear, transfer-zero and tiny-amplitude cases.
+- [ ] **CPP-03.2 / CPP-04.2**: Benchmark independently supported accelerators on the same bounded frequency/sky/segment chunks; report host-device bytes, synchronization, peak memory and errors against CPU, not throughput obtained by reducing physical precision.
