@@ -14,3 +14,8 @@ Complete these checkpoints within their parent tasks; keep the parent open until
 - [ ] **CPP-02.1 - Qualify array interoperability**: Test complex/real dtypes, strides, byte counts, ownership and exceptions through pybind11. Record actual data copies.
 - [ ] **CPP-03.1 - Qualify CUDA memory and compute paths**: Compare explicitly selected kernels against CPU references across chunk sizes and device memory limits; test fallback without GPU.
 - [ ] **CPP-04.1 - Qualify ROCm memory and compute paths**: Validate equivalent mathematical contracts independently on AMD hardware. Record device and toolchain versions, accuracy and transfer cost.
+
+## Observation and spectral qualification checkpoints
+
+- [ ] Compare CPU complex spectral reductions and any required GPU kernels against the direct DFT/Parseval reference for odd/even lengths, physical-scale amplitudes and phase; preserve unit metadata at bindings.
+- [ ] Benchmark only profiled hot paths using bounded small records; qualify CUDA and ROCm independently and report unavailable hardware rather than claiming backend equivalence.
