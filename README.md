@@ -12,7 +12,9 @@ The initial native CPU library implements a checked numerical accumulation primi
 
 ## Technology
 
-C++20, CMake, pybind11; optional CUDA and ROCm. Linux is the target platform. Software releases are distributed through GitHub Releases and applicable Python and Conda package channels.
+Rust-first production on Linux; independent C++20 scientific and CUDA/ROCm backends where justified. Python is a reference, notebook/CLI interface or framework-specific adapter, not the sole production engine. PyO3 binds Rust and pybind11 binds C++; common versioned data contracts, parallel CPU and distributed Slurm/HTCondor task design are required from the start. No unconditional CUDA dependency or silent backend fallback.
+
+Own independent C++20 scientific kernels and optional CUDA/ROCm implementations; use pybind11 only for bindings. Maintain CPU parity, deterministic tolerances and explicit accelerator fallback.
 
 ## Dependencies
 
