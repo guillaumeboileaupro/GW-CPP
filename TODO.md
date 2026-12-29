@@ -24,3 +24,8 @@ Complete these checkpoints within their parent tasks; keep the parent open until
 
 - [ ] **CPP-01.2**: Profile the retarded LISA harmonic and broadband link-response paths before kernel selection. If justified, compare batched finite-arm sinc/complex carrier and delay-prefix reductions against Python static endpoint and moving-orbit references, including near-collinear, transfer-zero and tiny-amplitude cases.
 - [ ] **CPP-03.2 / CPP-04.2**: Benchmark independently supported accelerators on the same bounded frequency/sky/segment chunks; report host-device bytes, synchronization, peak memory and errors against CPU, not throughput obtained by reducing physical precision.
+
+## Native-first architecture correction
+
+- [ ] **Native production gate**: Own independent C++20 scientific kernels and optional CUDA/ROCm implementations; use pybind11 only for bindings. Maintain CPU parity, deterministic tolerances and explicit accelerator fallback. Record owned native API, shared data schema, independent scientific parity, Linux build, parallel CPU and bounded-memory measurements. Qualify CUDA/ROCm and distributed execution by workload; do not close this gate on documentation or Python-only tests.
+- [ ] **Constants and configuration gate**: Audit all physical literals and consume versioned GW-Constants where applicable; retain explicit configuration, reference fixtures and historical parameter sets; test unit and binary64 parity.
