@@ -32,6 +32,7 @@ cmake -S . -B build && cmake --build build && ctest --test-dir build --output-on
 - [Tasks](TODO.md)
 - [Validation](docs/VALIDATION.md)
 - [User workflows](docs/USER_EXPERIENCE.md)
+- [Notebook interface](docs/NOTEBOOK_INTERFACE.md)
 
 ## Licence
 
